@@ -1,5 +1,5 @@
 * [Home](https://github.com/mkusher/padawan.php/wiki)
 * [Editors plugins](https://github.com/mkusher/padawan.php/wiki/Editor-plugins)
-  * [List](https://github.com/mkusher/padawan.php/wiki)
+  * [List](https://github.com/mkusher/padawan.php#plugins-for-editors)
 * [Extensions](https://github.com/mkusher/padawan.php/wiki)
   * [List](https://github.com/mkusher/padawan.php/wiki/Plugins-list)
