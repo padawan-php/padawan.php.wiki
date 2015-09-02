@@ -1,4 +1,4 @@
-Padawan.php package provides 2 command line bins:
+Padawan.php package provides 2 command line scripts:
 - `padawan` - cli for padawan.php
 - `padawan-server` - script for starting padawan.php http server
 
