@@ -14,16 +14,18 @@ You can find all routes [here](https://github.com/mkusher/padawan.php/blob/maste
 
 ## /complete
 
-```python
-        params = {
-            'filepath': filepath.replace(curPath, ""),
-            'line': request_data['line_num'],
-            'column': request_data['column_num'],
-            'path': curPath
-        }
+```http
+POST /complete?filepath=%FILEPATH%&line=%LINENUMBER%&column=%COLUMNNUMBER%&path=%PROJECTROOT%
+
+%FILECONTENTS%
 ```
 
-and file contents in request body.
+Where:
+- %FILEPATH% - relative path to the current file from the project root
+- %LINENUMBER% - cursor's line number
+- %COLUMNNUMBER% - cursor's column number
+- %PROJECTROOT% - path to the project root
+- %FILECONTENTS% - new file contents
 
 # padawan(CLI)
 
