@@ -1,15 +1,19 @@
-As of now there are 4 urls(You can see them [here](https://github.com/mkusher/padawan.php/blob/master/src/Application/HTTP/Router.php)):
-- complete
-- generate
-- save
-- kill
+Padawan.php package provides 2 command line bins:
+- `padawan` - cli for padawan.php
+- `padawan-server` - script for starting padawan.php http server
 
-And there are 3 cli commands(You can see them [here](https://github.com/mkusher/padawan.php/blob/master/src/Application/CLI/Router.php)):
-- generate
-- save
-- plugin
+#padawan-server
 
-Talking about `/complete` you've just need to send in request uri(query string):
+There are 4 urls:
+- `/complete`
+- `/save`
+- `/kill`
+- `/load`
+
+You can see all routes [here](https://github.com/mkusher/padawan.php/blob/master/src/Application/HTTP/Router.php)
+
+## /complete
+
 ```python
         params = {
             'filepath': filepath.replace(curPath, ""),
@@ -21,4 +25,19 @@ Talking about `/complete` you've just need to send in request uri(query string):
 
 and file contents in request body.
 
-Talking about `plugin` command you've just need to pass 2 arguments: command name(`add` or `remove`) and plugin name.
+# padawan(CLI)
+
+There are 3 cli commands:
+- generate
+- update
+- plugin
+
+(You can see them [here](https://github.com/mkusher/padawan.php/blob/master/src/Application/CLI/Router.php))
+
+## plugin
+
+Plugin command accepts 2 arguments: action( `add` or `remove` ) and plugin name( e.g. `mkusher/padawan-symfony` ).
+
+## generate
+
+Generate command doesn't have arguments, it will generate index for a project of the current working directory.
