@@ -14,6 +14,7 @@ You can find all routes [here](https://github.com/mkusher/padawan.php/blob/maste
 
 ## /complete
 
+HTTP request format:
 ```http
 POST /complete?filepath=%FILEPATH%&line=%LINENUMBER%&column=%COLUMNNUMBER%&path=%PROJECTROOT%
 
@@ -21,11 +22,27 @@ POST /complete?filepath=%FILEPATH%&line=%LINENUMBER%&column=%COLUMNNUMBER%&path=
 ```
 
 Where:
-- %FILEPATH% - relative path to the current file from the project root
-- %LINENUMBER% - cursor's line number
-- %COLUMNNUMBER% - cursor's column number
-- %PROJECTROOT% - path to the project root
-- %FILECONTENTS% - new file contents
+- **%FILEPATH%** - relative path to the current file from the project root
+- **%LINENUMBER%** - cursor's line number
+- **%COLUMNNUMBER%** - cursor's column number
+- **%PROJECTROOT%** - path to the project root
+- **%FILECONTENTS%** - new file contents
+
+HTTP response:
+
+```json
+{
+    "completion": [
+        {
+            "description": "%SYMBOL_DESCRIPT%",
+            "menu": "%SYMBOL_NAME_FOR_MENU%",
+            "name": "%SYMBOL_NAME%",
+            "signature": "%SYMBOL_SIGNATURE%"
+        }
+    ],
+    "context": []
+}
+```
 
 # padawan(CLI)
 
