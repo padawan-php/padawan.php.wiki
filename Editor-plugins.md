@@ -10,7 +10,7 @@ There are 4 urls:
 - `/kill`
 - `/load`
 
-You can see all routes [here](https://github.com/mkusher/padawan.php/blob/master/src/Application/HTTP/Router.php)
+You can find all routes [here](https://github.com/mkusher/padawan.php/blob/master/src/Application/HTTP/Router.php)
 
 ## /complete
 
@@ -32,7 +32,7 @@ There are 3 cli commands:
 - update
 - plugin
 
-(You can see them [here](https://github.com/mkusher/padawan.php/blob/master/src/Application/CLI/Router.php))
+You can find all commands [here](https://github.com/mkusher/padawan.php/blob/master/src/Application/CLI/Router.php)
 
 ## plugin
 
