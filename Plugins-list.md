@@ -5,7 +5,7 @@ Plugin for PHP-DI container. Adds FQCN completion and type resolving for `contai
 Plugin for Symfony2. Adds services' names completion and type resolving for `container->get` and `controller->get`
 
 ### [pbogut/padawan-magento](https://github.com/pbogut/padawan.php-magento)
-Plugin for Magento
+Plugin for Magento 1. Adds models and helpers names completion and type resolving for `Mage::` factory methods.
 
 ----------------
 
