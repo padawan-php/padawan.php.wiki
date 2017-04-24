@@ -8,3 +8,15 @@
 * * * Cursor on local definition of property returns type information of property
 * List closest implementing/extending classes|interfaces of current class|interface
 * List missing implementations if extending abstract class | implementing interface(s)
+
+## API
+
+There should be a generic response format so different applications like vim/sublime/xyz can process the response.
+
+Minimum viable response format for closest definition:
+Candidate:
+- path to file relative to project root
+- line number
+
+For implementing/extending classes:
+List of candidates (file and line no)
