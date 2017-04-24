@@ -14,9 +14,15 @@
 There should be a generic response format so different applications like vim/sublime/xyz can process the response.
 
 Minimum viable response format for closest definition:
+
 Candidate:
 - path to file relative to project root
 - line number
 
 For implementing/extending classes:
-List of candidates (file and line no)
+
+- List of candidates (file and line no)
+
+Missing abstract|interface methods:
+
+* Method signature
