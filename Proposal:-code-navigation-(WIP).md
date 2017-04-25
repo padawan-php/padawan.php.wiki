@@ -2,7 +2,7 @@
 
 * Context aware definition search
 * * use|alias awareness​ for types
-* * With cursor on a method call it should return the nearest implementation (same class|closest parent|interface)
+* * With cursor on a method call it should return the nearest definition (same class|closest parent)
 * * * If the cursor is on a local method definition it should return next higher definition (parent class|interface)
 * * with cursor on usage of property it should return the nearest definition (same class|closest parent)
 * * * Cursor on local definition of property returns type information of property
