@@ -1,8 +1,6 @@
 # Possible functionalities
 
-* Context aware definition search
-  * use|alias awareness​ for types
-  * jump to parent from anywhere in current class: **done**
+* jump to parent class/interfaces from anywhere in current class: **done**
 * List closest implementing/extending classes|interfaces of current class|interface: **done for classes**
 * List missing implementations if extending abstract class | implementing interface(s)
 
